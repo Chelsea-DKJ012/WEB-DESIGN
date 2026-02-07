@@ -1,0 +1,18 @@
+/* Reset default browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styling global */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+/* Root react */
+#root {
+  min-height: 100vh;
+}
