@@ -9,7 +9,7 @@
  import ragnarokx from "../assets/images/rog.jpg";
  import dragonraja from "../assets/images/dragonraja.jpg";
  import lifeafter from "../assets/images/lifeafter.jpg";
- import blackdessert from "../assets/images/Blackdessert.jpg";
+ import blackdessert from "../assets/images/blackdessert.jpg";
  import lordmobile from "../assets/images/lordmobile.jpg";
  import sos from "../assets/images/sos.jpg";
  import riseofkingdoms from "../assets/images/riseofkingdom.jpg";
